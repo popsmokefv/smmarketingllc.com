@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SM Marketing helps nonprofits and businesses grow with direct mail, digital marketing, printing, and branding services. Serving Washington DC, Maryland & Virginia.">
+    <title>SM Marketing | Direct Mail & Digital Marketing Agency | DC, MD, VA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style/style.css">
+    <script src="script/script.js" defer></script>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+    <div class="nav-inner">
+        <a class="nav-logo" href="#" onclick="navigate('home');return false">
+            <img src="img/smmarketingllc-logo.webp">
+        </a>
+        <ul class="nav-links">
+            <li><a href="#" onclick="navigate('home');return false" data-page="home">Home</a></li>
+            <li><a href="#" onclick="navigate('services');return false" data-page="services">Our Services</a></li>
+            <li><a href="#" onclick="navigate('business');return false" data-page="business">Business Solutions</a></li>
+            <li><a href="#" onclick="navigate('about');return false" data-page="about">About Us</a></li>
+            <li><a href="#" onclick="navigate('blog');return false" data-page="blog">Blog</a></li>
+        </ul>
+        <button class="nav-cta" onclick="navigate('contact')">Contact Us</button>
+        <button class="hamburger" id="hbg" onclick="toggleMenu()" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div id="mobile-menu">
+    <a href="#" onclick="nav2('home');return false" data-mpage="home">Home</a>
+    <a href="#" onclick="nav2('services');return false" data-mpage="services">Our Services</a>
+    <a href="#" onclick="nav2('business');return false" data-mpage="business">Business Solutions</a>
+    <a href="#" onclick="nav2('about');return false" data-mpage="about">About Us</a>
+    <a href="#" onclick="nav2('contact');return false" data-mpage="contact">Contact</a>
+    <a href="#" onclick="nav2('blog');return false" data-mpage="blog">Blog</a>
+</div>
+
+
+<!-- ===== HOME ===== -->
+<section id="page-home" class="page-section active">
+
+    <div class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-bg2"></div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <div class="dot"></div>
+                <span>Serving Washington DC &middot; Maryland &middot; Virginia</span>
+            </div>
+            <p class="hero-eyebrow">Direct Mail &nbsp;&middot;&nbsp; Digital Marketing &nbsp;&middot;&nbsp; Printing &nbsp;&middot;&nbsp; Branding</p>
+            <h1>Transforming <em>Nonprofit Fundraising</em><br>with Data-Driven Strategies</h1>
+            <p class="hero-sub">Partner with SM Marketing to unlock the full potential of your nonprofit's fundraising efforts. With data-driven strategies and creative solutions, we help you achieve your goals and drive meaningful change.</p>
+            <div class="hero-ctas">
+                <button class="btn-primary" onclick="navigate('contact')">Get a Free Consultation</button>
+                <button class="btn-outline" onclick="navigate('services')">Explore Services</button>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <p>Scroll</p>
+            <span></span>
+        </div>
+    </div>
+
+    <!-- Stats Bar -->
+    <div class="stats-bar">
+        <div class="container">
+            <div class="stats-grid">
+                <div>
+                    <div class="stat-num">30+</div>
+                    <div class="stat-label">Years of Experience</div>
+                </div>
+                <div>
+                    <div class="stat-num">DC &middot; MD &middot; VA</div>
+                    <div class="stat-label">Metro Area Coverage</div>
+                </div>
+                <div>
+                    <div class="stat-num">95%</div>
+                    <div class="stat-label">YoY Revenue Increase Achieved for Clients</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Services Overview -->
+    <div class="section">
+        <div class="container">
+            <div class="intro-block">
+                <div class="gold-line"></div>
+                <p class="t-label">What We Do</p>
+                <h2 style="margin-top:.4rem">Our Services</h2>
+                <p>We provide a full range of professional marketing and fundraising services to help nonprofits and businesses achieve lasting growth.</p>
+            </div>
+            <div class="svc-grid">
+                <div class="svc-card">
+                    <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg></div>
+                    <h4>Analytical &amp; Strategic Consultation</h4>
+                    <p>Data-driven insights and strategic planning to maximize your fundraising results and donor engagement.</p>
+                    <div class="lm"><button class="btn-text" onclick="navigate('services')">Learn More</button></div>
+                </div>
+                <div class="svc-card">
+                    <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg></div>
+                    <h4>Direct Mail</h4>
+                    <p>End-to-end solutions including printing, mailing, and personalized data processing for fundraising campaigns.</p>
+                    <div class="lm"><button class="btn-text" onclick="navigate('services')">Learn More</button></div>
+                </div>
+                <div class="svc-card">
+                    <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6.72 13.829c-.24.03-.48.062-.72.096m.72-.096a42.415 42.415 0 0110.56 0m-10.56 0L6.34 18m10.94-4.171c.24.03.48.062.72.096m-.72-.096L17.66 18m0 0l.229 2.523a1.125 1.125 0 01-1.12 1.227H7.231c-.662 0-1.18-.568-1.12-1.227L6.34 18m11.318 0h1.091A2.25 2.25 0 0021 15.75V9.456c0-1.081-.768-2.015-1.837-2.175a48.055 48.055 0 00-1.913-.247M6.34 18H5.25A2.25 2.25 0 013 15.75V9.456c0-1.081.768-2.015 1.837-2.175a48.041 48.041 0 011.913-.247m10.5 0a48.536 48.536 0 00-10.5 0m10.5 0V3.375c0-.621-.504-1.125-1.125-1.125h-8.25c-.621 0-1.125.504-1.125 1.125v3.659M18 10.5h.008v.008H18V10.5zm-3 0h.008v.008H15V10.5z"/></svg></div>
+                    <h4>Printing</h4>
+                    <p>High-quality printing services — postcards, letters, brochures, and more — delivered on time and on budget.</p>
+                    <div class="lm"><button class="btn-text" onclick="navigate('services')">Learn More</button></div>
+                </div>
+                <div class="svc-card">
+                    <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg></div>
+                    <h4>Digital Marketing</h4>
+                    <p>SEO, social media, PPC advertising, email marketing, and content creation to elevate your online presence.</p>
+                    <div class="lm"><button class="btn-text" onclick="navigate('services')">Learn More</button></div>
+                </div>
+                <div class="svc-card">
+                    <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16.862 4.487l1.687-1.688a1.875 1.875 0 112.652 2.652L10.582 16.07a4.5 4.5 0 01-1.897 1.13L6 18l.8-2.685a4.5 4.5 0 011.13-1.897l8.932-8.931zm0 0L19.5 7.125M18 14v4.75A2.25 2.25 0 0115.75 21H5.25A2.25 2.25 0 013 18.75V8.25A2.25 2.25 0 015.25 6H10"/></svg></div>
+                    <h4>Copywriting &amp; Graphic Design</h4>
+                    <p>Compelling content and visually striking design tailored for digital and direct mail campaigns.</p>
+                    <div class="lm"><button class="btn-text" onclick="navigate('services')">Learn More</button></div>
+                </div>
+                <div class="svc-card">
+                    <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg></div>
+                    <h4>Telemarketing</h4>
+                    <p>Personalized donor outreach, pledge solicitation, tele-townhall events, robo calling, and text messaging.</p>
+                    <div class="lm"><button class="btn-text" onclick="navigate('services')">Learn More</button></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CTA -->
+    <div class="cta-sec">
+        <div class="container">
+            <p class="t-label mb1">Trusted Expertise</p>
+            <h2>Nearly 30 Years of<br>Fundraising Excellence</h2>
+            <p>When you partner with SM Marketing, you gain a trusted ally with unparalleled expertise in design, strategy, and tone — consistently delivering higher response rates and average gifts for our clients.</p>
+            <div class="btns">
+                <button class="btn-primary" onclick="navigate('about')">About Our Team</button>
+                <button class="btn-outline" onclick="navigate('business')">Business Solutions</button>
+            </div>
+        </div>
+    </div>
+
+</section>
+
+
+<!-- ===== SERVICES ===== -->
+<section id="page-services" class="page-section">
+    <div class="page-header">
+        <div class="container page-header-inner">
+            <p class="breadcrumb">SM Marketing</p>
+            <h1>Our Services</h1>
+            <p class="sub">Comprehensive marketing and fundraising solutions for nonprofits and businesses across the DC Metro area. Tap any service to explore full details.</p>
+        </div>
+    </div>
+    <div class="section">
+        <div class="container">
+            <div class="expand-cards">
+
+                <div class="expand-card" id="s1">
+                    <div class="ec-header" onclick="toggleCard('s1')">
+                        <div class="ec-left"><span class="ec-num">01</span><span class="ec-title">Analytical, Strategic &amp; Creative Consultation</span></div>
+                        <div class="ec-tog">+</div>
+                    </div>
+                    <div class="ec-body"><div class="ec-body-inner"><div class="ec-content">
+                        <h5>Data-Driven Strategies</h5>
+                        <p>Our team specializes in in-depth analysis of your nonprofit's donor data to uncover valuable insights. We utilize advanced analytics tools to segment your donor base, identify patterns and trends, and pinpoint strategies that yield the highest response rates, larger gifts, and increased donor retention.</p>
+                        <h5>Strategic Planning</h5>
+                        <p>Armed with data insights, we collaborate closely with your organization to develop strategic fundraising plans tailored to your goals. Our process involves setting clear objectives, defining target audiences, and outlining actionable steps — whether you're acquiring new donors, cultivating sustainers, or engaging major donors.</p>
+                        <h5>Continuous Analysis &amp; Optimization</h5>
+                        <p>We closely monitor campaign performance in real-time, conducting A/B testing and tracking key performance indicators to measure success. Our segmentation analysis allows us to refine targeting and messaging based on donor preferences, maximizing response rates and ROI.</p>
+                        <h5>Comprehensive "Master File" Analysis</h5>
+                        <p>At the heart of our approach is the annual comprehensive "master file" analysis — an in-depth look at all your donors across all channels, providing valuable insights into donor acquisition, retention, and lifetime value. This helps us identify opportunities for growth and optimize your fundraising strategy for long-term success.</p>
+                        <div class="mt1"><button class="btn-outline" onclick="navigate('contact')" style="font-size:.7rem;padding:.55rem 1.4rem">Get Started</button></div>
+                    </div></div></div>
+                </div>
+
+                <div class="expand-card" id="s2">
+                    <div class="ec-header" onclick="toggleCard('s2')">
+                        <div class="ec-left"><span class="ec-num">02</span><span class="ec-title">Direct Mail Services</span></div>
+                        <div class="ec-tog">+</div>
+                    </div>
+                    <div class="ec-body"><div class="ec-body-inner"><div class="ec-content">
+                        <p>SM Marketing offers end-to-end solutions for printing, mailing, and data processing. Our team brings nearly 30 years of knowledge and expertise to every campaign, guaranteeing timely delivery and superior quality. From effective postage-saving methods to deep knowledge of U.S.P.S. guidelines, we ensure optimal mail delivery.</p>
+                        <h5>Personalized Data Processing</h5>
+                        <p>Our data processing services ensure your campaign is personalized and targeted to each recipient. We utilize advanced analytics to segment your mailing list and customize messaging based on donor preferences and past interactions — proven to increase response rates and average gift amounts.</p>
+                        <h5>Targeted Mailing List Acquisition</h5>
+                        <p>We leverage our extensive network to acquire targeted mailing lists tailored to your organization's specific needs and demographics. Our data-driven approach ensures your campaign reaches the right audience for maximum impact. Trust SM Marketing to elevate your fundraising efforts to new heights.</p>
+                        <div class="mt1"><button class="btn-outline" onclick="navigate('contact')" style="font-size:.7rem;padding:.55rem 1.4rem">Get Started</button></div>
+                    </div></div></div>
+                </div>
+
+                <div class="expand-card" id="s3">
+                    <div class="ec-header" onclick="toggleCard('s3')">
+                        <div class="ec-left"><span class="ec-num">03</span><span class="ec-title">Printing Services</span></div>
+                        <div class="ec-tog">+</div>
+                    </div>
+                    <div class="ec-body"><div class="ec-body-inner"><div class="ec-content">
+                        <p>We partner with trusted printing vendors to produce high-quality direct mail materials that reflect the professionalism and credibility of your organization. Whether it's postcards, letters, or brochures, we ensure your pieces are printed to the highest standards and delivered on time.</p>
+                        <p>As your full-service print provider for all sizes and formats — from marketing pieces and fundraising materials to promotional items — we manage the entire process, coordinating with vendors to secure the best pricing and ensure every deadline is met.</p>
+                        <div class="mt1"><button class="btn-outline" onclick="navigate('contact')" style="font-size:.7rem;padding:.55rem 1.4rem">Request a Quote</button></div>
+                    </div></div></div>
+                </div>
+
+                <div class="expand-card" id="s4">
+                    <div class="ec-header" onclick="toggleCard('s4')">
+                        <div class="ec-left"><span class="ec-num">04</span><span class="ec-title">Digital Marketing Services</span></div>
+                        <div class="ec-tog">+</div>
+                    </div>
+                    <div class="ec-body"><div class="ec-body-inner"><div class="ec-content">
+                        <h5>Digital Marketing</h5>
+                        <p>In today's digital age, online presence is crucial for nonprofits to expand their reach. At SM Marketing, we offer comprehensive Digital Marketing solutions designed to elevate your online visibility and engagement — spanning strategic planning, social media management, SEO, pay-per-click advertising, email marketing, and content creation.</p>
+                        <h5>Email Marketing</h5>
+                        <p>Email marketing remains one of the most effective channels for nonprofit organizations to communicate with supporters and solicit donations. We specialize in crafting impactful email campaigns tailored to your objectives and audience — from designing compelling templates to managing subscriber lists and analyzing campaign performance. Partner with us to cultivate donor relationships and drive fundraising success through email.</p>
+                        <div class="mt1"><button class="btn-outline" onclick="navigate('contact')" style="font-size:.7rem;padding:.55rem 1.4rem">Get Started</button></div>
+                    </div></div></div>
+                </div>
+
+                <div class="expand-card" id="s5">
+                    <div class="ec-header" onclick="toggleCard('s5')">
+                        <div class="ec-left"><span class="ec-num">05</span><span class="ec-title">Copywriting &amp; Graphic Design</span></div>
+                        <div class="ec-tog">+</div>
+                    </div>
+                    <div class="ec-body"><div class="ec-body-inner"><div class="ec-content">
+                        <h5>For Digital Marketing</h5>
+                        <p>Our copywriting services encompass persuasive ad copy, engaging social media posts, informative blog articles, and compelling email content. Our graphic design team creates eye-catching graphics, infographics, and multimedia content that enhance the visual appeal of your digital assets.</p>
+                        <h5>For Direct Mail Campaigns</h5>
+                        <p>We excel in writing persuasive fundraising letters, captivating donor appeals, and informative brochures that drive response rates and donations. Our designers bring your direct mail pieces to life with attention-grabbing layouts and personalized elements that resonate with recipients.</p>
+                        <p>Whether you need captivating digital content or visually appealing direct mail collateral, SM Marketing has the expertise and creativity to deliver results. Partner with us to inspire action from your donors.</p>
+                        <div class="mt1"><button class="btn-outline" onclick="navigate('contact')" style="font-size:.7rem;padding:.55rem 1.4rem">Get Started</button></div>
+                    </div></div></div>
+                </div>
+
+                <div class="expand-card" id="s6">
+                    <div class="ec-header" onclick="toggleCard('s6')">
+                        <div class="ec-left"><span class="ec-num">06</span><span class="ec-title">Telemarketing Services</span></div>
+                        <div class="ec-tog">+</div>
+                    </div>
+                    <div class="ec-body"><div class="ec-body-inner"><div class="ec-content">
+                        <p>Personalized communication plays a vital role in nurturing donor relationships. At SM Marketing, our Telemarketing Services engage donors in meaningful conversations and inspire them to support your cause. Our experienced team ensures your mission and fundraising initiatives are conveyed in the most effective way possible.</p>
+                        <p>From donor outreach and pledge solicitation to donor stewardship and follow-up, we provide comprehensive telemarketing solutions tailored to your organization's needs. We also provide tele-townhall events, robo calling, and text messaging — giving you the ability to customize donor engagement in a more personal setting.</p>
+                        <div class="mt1"><button class="btn-outline" onclick="navigate('contact')" style="font-size:.7rem;padding:.55rem 1.4rem">Get Started</button></div>
+                    </div></div></div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <div class="cta-sec">
+        <div class="container">
+            <p class="t-label mb1">Let's Talk</p>
+            <h2>Interested in Our Services?</h2>
+            <p>We want to know your needs exactly so we can provide the perfect solution. Let us know how we can meet your fundraising goals.</p>
+            <div class="btns"><button class="btn-primary" onclick="navigate('contact')">Contact Us Today</button></div>
+        </div>
+    </div>
+</section>
+
+
+<!-- ===== BUSINESS SOLUTIONS ===== -->
+<section id="page-business" class="page-section">
+    <div class="page-header">
+        <div class="container page-header-inner">
+            <p class="breadcrumb">SM Marketing</p>
+            <h1>Business Solutions</h1>
+            <p class="sub">Full-service marketing strategies to attract new customers, strengthen your brand, and increase sales across DC, Maryland &amp; Virginia.</p>
+        </div>
+    </div>
+    <div class="section">
+        <div class="container">
+            <div class="intro-block">
+                <div class="gold-line"></div>
+                <p class="t-label">For Businesses</p>
+                <h2 style="margin-top:.4rem;font-size:clamp(1.6rem,3vw,2.6rem)">Marketing Solutions That Help Your Business Grow</h2>
+                <p style="margin-top:.9rem">At SM Marketing, we combine proven strategies, creative design, and smart execution to help you stand out. Whether you're a small business in Bethesda, a startup in Arlington, or an established company in downtown DC — we help you attract the customers you need to succeed.</p>
+            </div>
+            <div class="expand-cards">
+
+                <div class="expand-card" id="b1">
+                    <div class="ec-header" onclick="toggleCard('b1')">
+                        <div class="ec-left"><span class="ec-num">01</span><span class="ec-title">Direct Mail &amp; Printing</span></div>
+                        <div class="ec-tog">+</div>
+                    </div>
+                    <div class="ec-body"><div class="ec-body-inner"><div class="ec-content">
+                        <p>From postcards to brochures, we manage cost-efficient, USPS-compliant production that grabs attention and gets results. High-quality print marketing still makes a lasting impression — and we specialize in helping Maryland, Virginia, and Washington DC businesses use it effectively.</p>
+                        <p>We coordinate with our trusted print partners on your behalf to secure the best prices, ensure deadlines are met, and deliver materials that reflect the professionalism and quality your business deserves.</p>
+                        <div class="mt1"><button class="btn-outline" onclick="navigate('contact')" style="font-size:.7rem;padding:.55rem 1.4rem">Get a Quote</button></div>
+                    </div></div></div>
+                </div>
+
+                <div class="expand-card" id="b2">
+                    <div class="ec-header" onclick="toggleCard('b2')">
+                        <div class="ec-left"><span class="ec-num">02</span><span class="ec-title">Digital Marketing</span></div>
+                        <div class="ec-tog">+</div>
+                    </div>
+                    <div class="ec-body"><div class="ec-body-inner"><div class="ec-content">
+                        <p>Boost your online presence with SEO, social media management, pay-per-click advertising, email marketing, and content creation. We help businesses across Washington DC, Northern Virginia, and Maryland rank higher on search engines, connect with local customers, and drive measurable results.</p>
+                        <p>Our digital marketing strategies are tailored to the competitive DC Metro market, ensuring your business reaches the right customers at the right time through the right channels.</p>
+                        <div class="mt1"><button class="btn-outline" onclick="navigate('contact')" style="font-size:.7rem;padding:.55rem 1.4rem">Get Started</button></div>
+                    </div></div></div>
+                </div>
+
+                <div class="expand-card" id="b3">
+                    <div class="ec-header" onclick="toggleCard('b3')">
+                        <div class="ec-left"><span class="ec-num">03</span><span class="ec-title">Social Media Management</span></div>
+                        <div class="ec-tog">+</div>
+                    </div>
+                    <div class="ec-body"><div class="ec-body-inner"><div class="ec-content">
+                        <p>Stay top of mind with your audience by letting us manage your social presence. We craft engaging posts, run targeted campaigns, and grow your following — helping local businesses build brand awareness and generate customer loyalty.</p>
+                        <p>From content calendars and community management to paid social campaigns and performance analytics, we handle every aspect of your social media so you can focus on running your business.</p>
+                        <div class="mt1"><button class="btn-outline" onclick="navigate('contact')" style="font-size:.7rem;padding:.55rem 1.4rem">Get Started</button></div>
+                    </div></div></div>
+                </div>
+
+                <div class="expand-card" id="b4">
+                    <div class="ec-header" onclick="toggleCard('b4')">
+                        <div class="ec-left"><span class="ec-num">04</span><span class="ec-title">Data Procurement &amp; Analysis</span></div>
+                        <div class="ec-tog">+</div>
+                    </div>
+                    <div class="ec-body"><div class="ec-body-inner"><div class="ec-content">
+                        <p>Our team specializes in helping businesses leverage the power of data to fuel smarter marketing decisions. We procure and analyze high-quality consumer data to uncover valuable insights about your target audience.</p>
+                        <p>Using advanced analytics and segmentation techniques, we identify patterns, trends, and customer behaviors that drive stronger response rates and return on investment. Our data-driven approach takes the guesswork out of marketing.</p>
+                        <div class="mt1"><button class="btn-outline" onclick="navigate('contact')" style="font-size:.7rem;padding:.55rem 1.4rem">Learn More</button></div>
+                    </div></div></div>
+                </div>
+
+                <div class="expand-card" id="b5">
+                    <div class="ec-header" onclick="toggleCard('b5')">
+                        <div class="ec-left"><span class="ec-num">05</span><span class="ec-title">Branding &amp; Graphic Design</span></div>
+                        <div class="ec-tog">+</div>
+                    </div>
+                    <div class="ec-body"><div class="ec-body-inner"><div class="ec-content">
+                        <p>Your brand should look as strong as your business. Our creative team designs logos, promotional materials, and marketing collateral that elevate your image, build credibility, and set your company apart in the crowded DC Metro market.</p>
+                        <p>From initial concept to final delivery, we work closely with you to ensure every design element accurately represents your brand identity and resonates with your target audience — creating lasting impressions that convert.</p>
+                        <div class="mt1"><button class="btn-outline" onclick="navigate('contact')" style="font-size:.7rem;padding:.55rem 1.4rem">Get Started</button></div>
+                    </div></div></div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <div class="cta-sec">
+        <div class="container">
+            <p class="t-label mb1">Ready to Grow?</p>
+            <h2>Let's Build Your Marketing Strategy</h2>
+            <p>Contact us today for a free consultation and discover how SM Marketing can help your DC Metro area business thrive.</p>
+            <div class="btns"><button class="btn-primary" onclick="navigate('contact')">Schedule a Free Consultation</button></div>
+        </div>
+    </div>
+</section>
+
+
+<!-- ===== ABOUT ===== -->
+<section id="page-about" class="page-section">
+    <div class="page-header">
+        <div class="container page-header-inner">
+            <p class="breadcrumb">SM Marketing</p>
+            <h1>About Us</h1>
+            <p class="sub">Unlocking Potential, Driving Impact: Your Partner in Comprehensive Fundraising Solutions.</p>
+        </div>
+    </div>
+    <div class="section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text">
+                    <div><div class="gold-line"></div><p class="t-label">Our Story</p></div>
+                    <h2 style="font-size:clamp(1.8rem,3.5vw,3rem)">Dedicated to Empowering Nonprofits &amp; Businesses</h2>
+                    <p>At SM Marketing, we're dedicated to empowering nonprofit organizations to achieve their fundraising goals and make a lasting impact on their missions. With decades of experience in the non-profit fundraising industry, we bring unparalleled expertise and a proven track record of success to every campaign we undertake.</p>
+                    <p>With nearly 30 years of experience, SM Marketing has honed its skills in providing full-service multi-channel fundraising services to non-profit organizations. Our journey in the industry has equipped us with invaluable insights into what works best when it comes to engaging donors and driving donations.</p>
+                    <p>We specialize in the production of direct mail and digital campaigns, understanding the nuances of design, specifications, and tone that yield the highest response rates and average gifts from donors. When you partner with SM Marketing, you're not just getting a service provider — you're gaining a trusted partner dedicated to your success.</p>
+                    <div style="margin-top:.5rem"><button class="btn-primary" onclick="navigate('contact')">Partner With Us</button></div>
+                </div>
+                <div>
+                    <div class="about-highlights">
+                        <div class="hl-item"><div class="hl-num">30+</div><div class="hl-label">Years of Experience</div></div>
+                        <div class="hl-item"><div class="hl-num">95%</div><div class="hl-label">YoY Revenue Increase for Clients</div></div>
+                        <div class="hl-item"><div class="hl-num">Multi-Channel</div><div class="hl-label">Direct Mail &amp; Digital Expertise</div></div>
+                        <div class="hl-item"><div class="hl-num">DC&middot;MD&middot;VA</div><div class="hl-label">Metro Area Coverage</div></div>
+                    </div>
+                    <div class="about-quote">
+                        <p class="t-label" style="margin-bottom:.6rem">Our Mission</p>
+                        <p>"To empower nonprofits and businesses with data-driven strategies, creative solutions, and dedicated partnership — driving meaningful change and measurable results for every client we serve."</p>
+                    </div>
+                    <div class="about-address">
+                        <p class="t-label" style="margin-bottom:.6rem">Our Office</p>
+                        <p>9711 Washingtonian Boulevard<br>Suite 550 - PMB #486<br>Gaithersburg, MD 20878<br>United States</p>
+                        <a href="tel:+13014761313" style="display:block;margin-top:.7rem;color:var(--gold);font-size:.87rem">+1.301.476.1313</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="cta-sec">
+        <div class="container">
+            <p class="t-label mb1">First-Time Clients</p>
+            <h2>Complimentary Program Analysis</h2>
+            <p>We offer a complimentary program analysis for first-time clients — identifying key areas for growth and providing actionable insights to optimize your fundraising across direct mail and digital channels.</p>
+            <div class="btns"><button class="btn-primary" onclick="navigate('contact')">Schedule Your Analysis</button></div>
+        </div>
+    </div>
+</section>
+
+
+<!-- ===== CONTACT ===== -->
+<section id="page-contact" class="page-section">
+    <div class="page-header">
+        <div class="container page-header-inner">
+            <p class="breadcrumb">SM Marketing</p>
+            <h1>Contact Us</h1>
+            <p class="sub">Excited to explore how we can support your cause? Fill out the form and let's start the conversation.</p>
+        </div>
+    </div>
+    <div class="section">
+        <div class="container">
+            <div class="contact-grid">
+                <div>
+                    <div class="gold-line"></div>
+                    <p class="t-label" style="margin-bottom:2rem">Get in Touch</p>
+                    <div class="ci-item">
+                        <p class="ci-label">Address</p>
+                        <p class="ci-val">9711 Washingtonian Boulevard<br>Suite 550 - PMB #486<br>Gaithersburg, MD 20878<br>United States</p>
+                    </div>
+                    <div class="ci-item">
+                        <p class="ci-label">Phone</p>
+                        <a href="tel:+13014761313" class="ci-val" style="color:var(--gold)">+1.301.476.1313</a>
+                    </div>
+                    <div class="ci-item">
+                        <p class="ci-label">Serving</p>
+                        <p class="ci-val">Washington DC &middot; Maryland &middot; Virginia</p>
+                    </div>
+                    <div class="ci-item">
+                        <p class="ci-label">Follow Us</p>
+                        <div class="social-row">
+                            <a href="https://www.facebook.com/people/SM-Marketing-LLC/100068127525047/" target="_blank" class="soc-btn" aria-label="Facebook"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+                            <a href="https://www.instagram.com/smmarketingllc/" target="_blank" class="soc-btn" aria-label="Instagram"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+                            <a href="https://twitter.com/SM_Marketingllc" target="_blank" class="soc-btn" aria-label="Twitter/X"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <div class="gold-line"></div>
+                    <p class="t-label" style="margin-bottom:2rem">Send a Message</p>
+                    <div class="cf">
+                        <div class="form-row">
+                            <div class="fg"><label class="fl" for="cn">Name</label><input id="cn" type="text" class="fi" placeholder="Your full name"></div>
+                            <div class="fg"><label class="fl" for="ce">Email</label><input id="ce" type="email" class="fi" placeholder="your@email.com"></div>
+                        </div>
+                        <div class="fg"><label class="fl" for="cp">Phone</label><input id="cp" type="tel" class="fi" placeholder="(xxx) xxx-xxxx"></div>
+                        <div class="fg"><label class="fl" for="cm">Message</label><textarea id="cm" class="ft" placeholder="Tell us about your organization and how we can help..."></textarea></div>
+                        <button class="btn-primary" onclick="submitForm()" style="align-self:flex-start">Send Message</button>
+                        <div class="form-ok" id="fok">&#10003;&nbsp; Your message has been sent! We'll be in touch shortly.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- ===== BLOG ===== -->
+<section id="page-blog" class="page-section">
+    <div class="page-header">
+        <div class="container page-header-inner">
+            <p class="breadcrumb">SM Marketing</p>
+            <h1>Blog</h1>
+            <p class="sub">Marketing insights, fundraising strategies, and growth tips for nonprofits and businesses in the DC Metro area.</p>
+        </div>
+    </div>
+    <div class="section">
+        <div class="container">
+            <div class="blog-grid">
+
+                <div class="blog-card" id="bc1">
+                    <div class="blog-meta"><span class="blog-tag">Year-End Giving</span><span class="blog-date">November 26, 2025</span></div>
+                    <h3 onclick="toggleBlog('bc1')">Free Up Your Time and Boost Results This Year-End with SM Marketing</h3>
+                    <p class="blog-teaser">As the year-end season ramps up, nonprofits and small businesses are juggling campaigns, budgets, and deadlines — often with limited staff and resources. At SM Marketing, we understand the pressure and step in to manage your production process from start to finish.</p>
+                    <button class="blog-toggle" onclick="toggleBlog('bc1')">Read More <span class="arr">&#8595;</span></button>
+                    <div class="blog-body"><div class="blog-body-inner"><div class="blog-full">
+                        <p>Partner with SM Marketing to make your year-end marketing easier, faster, and more effective:</p>
+                        <ul>
+                            <li><strong>Full-Service Direct Mail Production:</strong> From graphic design to print to delivery, we handle every detail so you can focus on your mission, not your mail.</li>
+                            <li><strong>Printing You Can Trust:</strong> High-quality, cost-efficient printing that makes your message stand out and your budget go further.</li>
+                            <li><strong>Vendor Management Made Easy:</strong> We coordinate with printers and mailshops on your behalf to get the best prices and ensure deadlines are met.</li>
+                            <li><strong>Digital &amp; Mail Integration:</strong> Combine your print outreach with smart email and online campaigns for maximum donor or customer engagement.</li>
+                            <li><strong>Expert Support, Every Step:</strong> With decades of experience, we help you plan, produce, and execute campaigns that perform.</li>
+                        </ul>
+                        <p>Your message deserves to be seen — and your team deserves the time to focus on what matters most. Let SM Marketing take the production stress off your plate so you can finish the year strong.</p>
+                        <p><button class="btn-outline" onclick="navigate('contact')" style="font-size:.7rem;padding:.55rem 1.4rem;margin-top:.9rem">Schedule Your Free Consultation</button></p>
+                    </div></div></div>
+                </div>
+
+                <div class="blog-card" id="bc2">
+                    <div class="blog-meta"><span class="blog-tag">Nonprofits</span><span class="blog-date">July 16, 2025</span></div>
+                    <h3 onclick="toggleBlog('bc2')">Empowering Non-Profits to Reach New Heights</h3>
+                    <p class="blog-teaser">At SM Marketing, we understand the unique challenges non-profits face in expanding their donor base, increasing revenue, and managing effective fundraising campaigns. With nearly 30 years of experience, we deliver data-driven solutions that empower organizations to achieve their mission.</p>
+                    <button class="blog-toggle" onclick="toggleBlog('bc2')">Read More <span class="arr">&#8595;</span></button>
+                    <div class="blog-body"><div class="blog-body-inner"><div class="blog-full">
+                        <p>With nearly 30 years of experience in direct marketing, we specialize in delivering data-driven solutions that empower organizations to achieve their mission while driving measurable results. Trust us to help you unlock the full potential of your fundraising efforts and drive meaningful change for your cause.</p>
+                        <p>One example of our impact: in just six months, we increased a prominent public health movement organization's year-over-year revenue by <strong>95%</strong>, expanded their donor base, and streamlined their operations — allowing their team to focus on their core mission.</p>
+                        <p>To further support your organization, we are offering a <strong>complimentary program analysis</strong> for first-time clients. This analysis will help identify key areas for growth and provide actionable insights into optimizing your fundraising efforts across direct mail and digital channels.</p>
+                        <p>Let SM Marketing manage the complexities of your fundraising programs, allowing you to focus on what matters most — your mission.</p>
+                        <p><button class="btn-outline" onclick="navigate('contact')" style="font-size:.7rem;padding:.55rem 1.4rem;margin-top:.9rem">Schedule a Consultation</button></p>
+                    </div></div></div>
+                </div>
+
+                <div class="blog-card" id="bc3">
+                    <div class="blog-meta"><span class="blog-tag">Marketing Tips</span><span class="blog-date">July 16, 2025</span></div>
+                    <h3 onclick="toggleBlog('bc3')">Make the Most of the Season with Smart Marketing</h3>
+                    <p class="blog-teaser">Each new season is a great opportunity to revisit your marketing goals. Whether it's refreshing your messaging, launching a new campaign, or setting fundraising targets — here are some tips for making and keeping your marketing resolutions.</p>
+                    <button class="blog-toggle" onclick="toggleBlog('bc3')">Read More <span class="arr">&#8595;</span></button>
+                    <div class="blog-body"><div class="blog-body-inner"><div class="blog-full">
+                        <p>The new season is a great reason to make and keep resolutions. Whether it's eating right or cleaning out the garage, the same discipline applies to your marketing strategy — set clear goals, create a plan, and stick to it.</p>
+                        <p>Apply the same thinking to your marketing: set clear goals, create a plan, and stick to it. SM Marketing can help you build a consistent marketing calendar that keeps your nonprofit or business top of mind throughout the year.</p>
+                        <p><button class="btn-outline" onclick="navigate('contact')" style="font-size:.7rem;padding:.55rem 1.4rem;margin-top:.9rem">Talk to Our Team</button></p>
+                    </div></div></div>
+                </div>
+
+                <div class="blog-card" id="bc4">
+                    <div class="blog-meta"><span class="blog-tag">Donor Engagement</span><span class="blog-date">July 16, 2025</span></div>
+                    <h3 onclick="toggleBlog('bc4')">Keep in Touch with Supporters &amp; Boost Loyalty</h3>
+                    <p class="blog-teaser">There are so many good reasons to communicate regularly with your donors and supporters. Tell them about campaigns and initiatives, update them with tips and information, and reinforce the impact of their contributions.</p>
+                    <button class="blog-toggle" onclick="toggleBlog('bc4')">Read More <span class="arr">&#8595;</span></button>
+                    <div class="blog-body"><div class="blog-body-inner"><div class="blog-full">
+                        <p>Consistent communication helps build trust, loyalty, and long-term relationships that keep people engaged with your mission. Whether through direct mail, email, or social media, staying top of mind ensures your supporters remember your cause when it's time to give.</p>
+                        <p>SM Marketing's multi-channel approach ensures your message reaches donors through the channels they prefer — creating a cohesive experience that strengthens your relationships and drives higher lifetime donor value.</p>
+                        <p><button class="btn-outline" onclick="navigate('contact')" style="font-size:.7rem;padding:.55rem 1.4rem;margin-top:.9rem">Learn More</button></p>
+                    </div></div></div>
+                </div>
+
+                <div class="blog-card" id="bc5">
+                    <div class="blog-meta"><span class="blog-tag">Content Strategy</span><span class="blog-date">July 16, 2025</span></div>
+                    <h3 onclick="toggleBlog('bc5')">Tips for Effective Content That Drives Action</h3>
+                    <p class="blog-teaser">Write about something you know. If you don't know much about a specific topic that will interest your readers, invite an expert to write about it. Great content starts with knowing your audience and speaking directly to their needs.</p>
+                    <button class="blog-toggle" onclick="toggleBlog('bc5')">Read More <span class="arr">&#8595;</span></button>
+                    <div class="blog-body"><div class="blog-body-inner"><div class="blog-full">
+                        <p>Great content starts with knowing your audience. Write about topics that matter to your donors, clients, or customers — and be specific about how your work impacts their lives or communities.</p>
+                        <p>At SM Marketing, our copywriting team specializes in crafting content that connects emotionally with readers and compels them to take action — whether that's donating, clicking, calling, or buying. Good content is the backbone of every effective marketing campaign.</p>
+                        <p><button class="btn-outline" onclick="navigate('contact')" style="font-size:.7rem;padding:.55rem 1.4rem;margin-top:.9rem">Talk to Our Team</button></p>
+                    </div></div></div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- ===== FOOTER ===== -->
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <div class="footer-logo"><img src="img/smmarketingllc-logo.webp"></div>    
+                <p class="footer-desc">SM Marketing helps nonprofits and businesses grow with direct mail, digital marketing, printing, and branding. Serving Washington DC, Maryland &amp; Virginia.</p>
+                <div class="footer-social">
+                    <a href="https://www.facebook.com/people/SM-Marketing-LLC/100068127525047/" target="_blank" class="soc-btn" aria-label="Facebook"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+                    <a href="https://www.instagram.com/smmarketingllc/" target="_blank" class="soc-btn" aria-label="Instagram"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+                    <a href="https://twitter.com/SM_Marketingllc" target="_blank" class="soc-btn" aria-label="Twitter/X"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h5>Navigation</h5>
+                <ul class="footer-links">
+                    <li><a href="#" onclick="navigate('home');return false">Home</a></li>
+                    <li><a href="#" onclick="navigate('services');return false">Our Services</a></li>
+                    <li><a href="#" onclick="navigate('business');return false">Business Solutions</a></li>
+                    <li><a href="#" onclick="navigate('about');return false">About Us</a></li>
+                    <li><a href="#" onclick="navigate('contact');return false">Contact</a></li>
+                    <li><a href="#" onclick="navigate('blog');return false">Blog</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h5>Contact</h5>
+                <p class="footer-ci">9711 Washingtonian Boulevard<br>Suite 550 - PMB #486<br>Gaithersburg, MD 20878</p>
+                <a href="tel:+13014761313" class="footer-ci">+1.301.476.1313</a>
+                <p class="footer-ci" style="margin-top:.9rem;font-size:.72rem;letter-spacing:.06em">Washington DC &middot; Maryland &middot; Virginia</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 SM Marketing LLC. All rights reserved.</p>
+            <p style="color:var(--gold);font-size:.72rem;letter-spacing:.1em">DC &middot; MD &middot; VA</p>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
